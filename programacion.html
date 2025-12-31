@@ -1,0 +1,133 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Proyecto Web Estructurado</title>
+    <link rel="stylesheet" href="css/estilos.css">
+
+</head>
+<body>
+
+    <header class="menu-fixed-wrapper">
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+            ? Menú
+        </button>
+        
+        <nav id="main-nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="partes.html">Partes y medidas</a></li>
+                <li><a href="jumpers.html">Jumpers</a></li>
+                <li><a href="conectores.html">Conectores</a></li>
+                <li><a href="bios.html">Bios</a></li>
+                <li><a href="apendice.html">Apendice</a></li>
+                <li><a href="drivers.html">Instalacion de Drivers</a></li>
+                <li><a href="programacion.html">Programacion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+        <h2>Programacion </h2>
+        <p>En esta parte podemos ver de forma, componentes que podemos colocar  </p>
+      
+
+        <p>Informaci&oacute;n General
+
+    El lenguaje que esta escrito es en C / C++ (utiliza cabeceras como .h y funciones de bajo nivel como outportb).
+
+    Prop&oacute;sito: Controlar hardware espec&iacute;fico (chip Super I/O Winbond W83627UHG) para funciones de Watchdog Timer (WDT) y Entrada/Salida Digital (DIO). </p>
+   
+</br>
+        <img src="img/50.jpg" alt="inicio de manual" class="imagen-contenido">
+</br>
+
+        <img src="img/51.jpg" alt="Tabla de contenido" class="imagen-contenido">
+
+
+</br>
+        <img src="img/52.jpg" alt="Tabla de contenido" class="imagen-contenido">
+
+
+</br>
+        <img src="img/53.jpg" alt="Tabla de contenido" class="imagen-contenido">
+
+        <p></p>
+
+
+
+</br>
+        <img src="img/54.jpg" alt="Tabla de contenido" class="imagen-contenido">
+
+        <p>Breve explicaci&oacute;n del c&oacute;digo:
+
+El prop&oacute;sito del c&oacute;digo es controlar un "perro guardi&aacute;n" (Watchdog Timer). Este es un dispositivo de seguridad que reinicia la computadora si el software se bloquea. <br>
+
+    Inicializaci&oacute;n: El c&oacute;digo busca el chip Winbond en las direcciones base de entrada/salida comunes (0x4E o 0x2E). <br>
+
+    Desbloqueo/Bloqueo: Para cambiar la configuraci&oacute;n, el chip requiere enviar una "clave" especial (0x87) dos veces al puerto de índice. Al terminar, se bloquea con 0xAA. <br>
+
+    WDTInitial: Configura el chip para que el temporizador pueda activar la se&ntilde;al de reset. <br>
+
+    WDTEnable: Activa el temporizador y establece un intervalo de tiempo (por ejemplo, 10 segundos). Si el programa no "alimenta" al perro antes de ese tiempo, el sistema se reinicia. <br>
+
+    WDTDisable: Desactiva el temporizador para que no reinicie el equipo..</p>
+
+
+
+</br>
+        <img src="img/55.jpg" alt="Tabla de contenido" class="imagen-contenido">
+
+      
+
+</br>
+        <img src="img/56.jpg" alt="Tabla de contenido" class="imagen-contenido">
+
+
+</br>
+        <img src="img/57.jpg" alt="Tabla de contenido" class="imagen-contenido">
+
+
+
+
+</br>
+        <img src="img/58.jpg" alt="Tabla de contenido" class="imagen-contenido">
+
+      
+</br>
+        <img src="img/59.PNG" alt="Tabla de contenido" class="imagen-contenido">
+
+        <p>Explicaci&oacute;n r&aacute;pida del cvdigo <br>
+
+Sirve para interactuar directamente con un chip Winbond (W83627UHG) que gestiona los pines f&iacute;sicos de la computadora: <br>
+
+    Acceso al Hardware: Utiliza comandos outportb e inportb para enviar se&ntilde;ales el&eacute;ctricas a direcciones de memoria espec&iacute;ficas. <br>
+
+    Seguridad (Unlock/Lock): El chip est&aacute; protegido; el c&oacute;digo env&iacute;a una "llave" (0x87) para poder configurarlo y luego lo "cierra" (0xAA) para evitar cambios accidentales. <br>
+
+    Configuraci&oacute;n de Pines: <br>
+
+        Direcci&oacute;n: Define si un pin es de entrada (recibe se&ntilde;al) o de salida (env&iacute;a se&ntilde;al). <br>
+
+        Estado: Lee si un pin est&aacute; en alto/bajo o cambia su voltaje para activar dispositivos externos. <br>
+
+     El main() busca el chip en dos direcciones posibles (0x4E o 0x2E), y si lo encuentra, hace parpadear los pines de salida como prueba.</p>
+
+
+
+ <br>
+
+
+
+
+
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mi Proyecto. Todos los derechos reservados.</p>
+        <p><a href="#">Contacto</a> | <a href="#">Aviso Legal</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

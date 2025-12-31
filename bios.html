@@ -1,0 +1,223 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Proyecto Web Estructurado</title>
+    <link rel="stylesheet" href="css/estilos.css">
+
+</head>
+<body>
+
+    <header class="menu-fixed-wrapper">
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+            ? Menú
+        </button>
+        
+        <nav id="main-nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="partes.html">Partes y medidas</a></li>
+                <li><a href="jumpers.html">Jumpers</a></li>
+                <li><a href="conectores.html">Conectores</a></li>
+                <li><a href="bios.html">Bios</a></li>
+                <li><a href="apendice.html">Apendice</a></li>
+                <li><a href="drivers.html">Instalacion de Drivers</a></li>
+                <li><a href="programacion.html">Programacion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+      
+
+        <h2>Bios y sus partes </h2>
+        <p>Aqui vemos las diferentes partes del CMOS del bios de la placa y las configuraciones que podemos realizar </p>
+
+        <img src="img/20.jpg" alt="inicio de manual" class="imagen-contenido">
+
+        <p> </p>
+   
+</br>
+        <img src="img/21.jpg" alt="inicio de manual" class="imagen-contenido">
+<p> En el curso vimos diferentes fornas de acceder al BIOS ( <a href="https://docs.google.com/presentation/d/1lXWZIjm4KuVyYNHf9E8NEMp2rhCLSneC/edit?usp=drive_link&ouid=112353905071042684930&rtpof=true&sd=true" >link para ver pag 6 </a>), en este caso nos deja en claro que la tecla &lt;DEL&gt; es con la que ingresamos a la configuraci&oacute;n </p> 
+</br>
+</br>
+<h2>Diferentes configuraciones de BIOS </h2> 
+</br>
+<h4>En Main encontramos lo basico para funcionamiento, EJ CPU y Memoria Ram</h4>
+        <img src="img/22.jpg" alt="Tabla de contenido" class="imagen-contenido">
+ <p> De igual manera que las PC tradicionales las BIOS  ( <a href="https://docs.google.com/presentation/d/1lXWZIjm4KuVyYNHf9E8NEMp2rhCLSneC/edit?usp=drive_link&ouid=112353905071042684930&rtpof=true&sd=true" >link a BIOS </a>) cuentan con varias partes , en este caso, main nos muestra algunos componentes: como CPU ( <a href="https://docs.google.com/presentation/d/1-M_DwNzK1T9Jiqvcq96xwtmwf84t7oHa/edit?usp=drive_link&ouid=112353905071042684930&rtpof=true&sd=true" > link  </a>) , RAM  ( <a href="https://docs.google.com/presentation/d/1ySNeR_ScMFsSbU6QSKy-QK3OuvDK0sJrfAfFak89rNk/edit?usp=drive_link"> link  </a>), Fecha y hora  </p>
+        <h4>Advanced settings podemos hacer configuraciones de CPU, Unid de almacenamiento, USB, etc</h4>
+
+        <img src="img/23.jpg" alt="inicio de manual" class="imagen-contenido">
+
+        <p> </p>
+   
+</br><h4>Configuracion de CPU</h4>
+        <img src="img/24.jpg" alt="inicio de manual" class="imagen-contenido">
+
+        <p>En esta parte de la configuracion vemos: 1. Especificaciones del Hardware<br>
+
+El sistema cuenta con un procesador (link a procesadores)  Intel Atom D525 con las siguientes caracter&iacute;sticas:
+
+    Velocidad: 1.80 GHz.
+
+    FSB (Front Side Bus): 800 MHz.
+
+    Cach&eacute;: L1 de 48 KB y L2 de 1024 KB.<br>
+
+2. Opciones de Configuraci&oacute;n<br>
+
+El manual detalla tres funciones principales que se pueden activar o desactivar:
+
+    Max CPUID Value Limit: Debe estar desactivado para sistemas modernos como Windows XP (ayuda con la compatibilidad de software antiguo).<br>
+
+    Execute-Disable Bit Capability: Una funci&oacute;n de seguridad que ayuda a prevenir ataques de "buffer overflow" (desbordamiento de memoria).<br>
+
+    Hyper-Threading Technology: Permite que un n&uacute;cleo procese dos hilos a la vez. Se recomienda activarlo para Windows XP y Linux.<br>
+
+3. Controles de Navegaci&oacute;n en el BIOS </p>
+   
+</br><h4>Configuracion de Unidades de Almacenamiento</h4>
+        <img src="img/25.jpg" alt="inicio de manual" class="imagen-contenido">
+
+        <p>Tenemos dos secciones principales con respecto a los discos (link a discos) :  <br>
+1. Configuraci&oacute;n de IDE (IDE Configuration)
+
+Esta secci&oacute;n se utiliza para gestionar los dispositivos de almacenamiento instalados.  <br>
+
+    Modos de ATA/IDE: Ofrece opciones como "Disabled", "Compatible" y "Enhanced". <br>
+
+    Configuraci&oacute;n SATA: Permite elegir entre el modo IDE o AHCI. <br>
+
+    Estado de Dispositivos: Muestra una lista de canales (Primary, Secondary, Third, Fourth) que actualmente aparecen como "Not Detected" (No detectados). <br>
+
+    Ajustes Adicionales: Incluye protecci&oacute;n contra escritura del disco duro y tiempo de espera para la detecci&oacute;n de IDE (configurado en 35 segundos). <br>
+
+2. Configuraci&oacute;n del Chipset Super IO (Win627UHG) <br>
+
+Esta parte permite configurar los puertos serie y el comportamiento de la energ&iacute;a </p>
+   
+</br><p>Puertos seriales y configuraciones de voltajes y temperaturas</p>
+        <img src="img/26.jpg" alt="inicio de manual" class="imagen-contenido">
+
+        <p> Desde aqui podemos ver los diferentes voltajes, temperaturas y el ventilador del CPU, la parte de refrigeracion nos sirve para ver si el mismo funciona y que temperatura tiene parte del PC  ( <a href="https://docs.google.com/presentation/d/1vu8RZnDff730hckAK03y83FhSNKlrMcD/edit?usp=drive_link&ouid=112353905071042684930&rtpof=true&sd=true" >link para ver la refrigeracion y la importancia de esta  </a>) <br> los voltajes que maneja la placa aqui descriptos son realizados directamente por la placa madre, ya que a diferencia de los pc tradicionales no tiene fuente generica ni modular ( <a href="https://docs.google.com/presentation/d/1Am_PCaKpLhE59FCYIOw7ly-LQmM7jYGe/edit?usp=drive_link&ouid=112353905071042684930&rtpof=true&sd=true" > link a fuentes </a> ) y usa un transformador similar a la de los equipos portatiles (<a href="https://docs.google.com/presentation/d/1ZD6eqOmV6vn6LgNK5DYpHJebvNoq9_M2/edit?usp=drive_link&ouid=112353905071042684930&rtpof=true&sd=true" > link a cargadores </a>)  </p>
+   
+</br><h4>Interfaz Avanzada de Configuraci&oacute;n y Energ&iacute;a</h4>
+        <img src="img/27.jpg" alt="inicio de manual" class="imagen-contenido">
+
+          <p> Tenemos varias secciones de configuraci&oacute;n avanzada : <br>
+1.Configuraci&oacute;n de Energ&iacute;a (ACPI): Se muestran las opciones para gestionar c&oacute;mo la computadora maneja el ahorro de energ&iacute;a y el encendido/apagado. <br>
+
+2. Modo de Suspensi&oacute;n (Suspend Mode): Permite elegir entre los estados S1 (POS), S3 o Auto. El modo S3 es el "Suspensi&oacute;n a RAM" m&aacute;s com&uacute;n, que ahorra m&aacute;s energ&oacute;a que el S1. <br>
+
+3. Versi&oacute;n de ACPI:  que ayuda al sistema operativo a gestionar las interrupciones de hardware de forma m&aacute;s eficiente. <br>
+
+4. Interfaz del BIOS: Se ven los controles t&iacute;picos de navegacion .</p>
+   
+</br><h4>Configuracion de Puente sur</h4>
+        <img src="img/28.jpg" alt="inicio de manual" class="imagen-contenido">
+
+        <p> </p>
+   
+</br><h4>Otras cosas que podemos configurar en el BIOS</h4>
+        <img src="img/29.jpg" alt="inicio de manual" class="imagen-contenido">
+
+        <p>Podemos ver en esta parte: <br> 
+
+    Power Management/APM: Esta funci&oacute;n est&aacute; habilitada de forma predeterminada.<br> 
+
+    Power Button Mode: Determina si el sistema se apaga o entra en modo de suspensi&oacute;n al presionar el bot&oacute;n de encendido.<br> 
+
+    Resume on Ring: Permite que el sistema se "despierte" desde un estado de suspensi&oacute;n mediante una llamada entrante a trav&eacute;s de un m&oacute;dem.<br> 
+
+    Resume on PME#: Utiliza eventos de administraci&oacute;n de energ&iacute;a de dispositivos PCI para reactivar el sistema.<br> 
+
+    Resume On RTC Alarm: Permite programar una hora espec&iacute;fica para que el sistema se encienda o despierte autom&aacute;ticamente. </p>
+   
+</br><h4>Configuracion de USB</h4>
+        <img src="img/30.jpg" alt="inicio de manual" class="imagen-contenido">
+
+        <p> </p>
+   
+</br><h4>Configuracion de PCI, Puertos IRQ y DMA</h4>
+        <img src="img/31.jpg" alt="inicio de manual" class="imagen-contenido">
+
+        <p> Aqui tenemos tres partes: <br> 
+Plug & Play O/S: Configurado en No, lo que indica que la BIOS (y no el sistema operativo) se encarga de configurar los dispositivos del sistema. <br>
+
+Asignaci&oacute;n de Recursos: Muestra una lista de IRQ (del 3 al 15) y canales DMA (del 0 al 7) que est&ieacute;n marcados como "Available" (disponibles) para ser asignados a perif&eacute;ricos.<br>
+
+Allocate IRQ to PCI VGA: Est&aacute; activado (Yes), permitiendo asignar una interrupci&oacute;n espec&iacute;fica a la tarjeta de video si esta lo requiere.</p>
+   
+</br>
+<h4>Parte para eleguir el orden de  Boot de la Placa, arranque o instalacion del Sistema Operativo <br>
+
+</h4>
+        <img src="img/32.jpg" alt="inicio de manual" class="imagen-contenido">
+
+        <p> Aqui temenos la parte de la configuracion del boot, desde qui podemos hacer que arranque desde la unidad de almacenamento o instalar un sistema operativo</p>
+   
+</br><h4>Cuenta con soporte para Mouse PS2, Administraci&oacute;n de Energía, 
+
+ 
+</h4>
+        <img src="img/33.jpg" alt="inicio de manual" class="imagen-contenido">
+
+        <p> </p>
+   
+</br><h4>Parte de Bios encargada de la seguridad del equipo</h4>
+        <img src="img/34.jpg" alt="inicio de manual" class="imagen-contenido">
+
+        <p>Tenemos diferentes formas de proteger nuestra configuracion de la PC </p>
+   
+</br><h4>Configuracion de cosas que estan en el puente sur y norte </h4>
+        <img src="img/35.jpg" alt="inicio de manual" class="imagen-contenido">
+
+        <h4>Configuracion de los graficos del equipo </h4>
+   
+</br>
+        <img src="img/36.jpg" alt="inicio de manual" class="imagen-contenido">
+<p> Configuraci&oacute;n de Video:<br>
+
+    DVMT Mode Select: Controla c&oacute;mo se asigna la memoria din&aacute;mica para los gr&aacute;ficos (por defecto en modo DVMT).<br>
+
+    DVMT/FIXED Memory: Establece el tama&ntilde;o m&aacute;ximo de memoria RAM compartida con el video (ej. 256MB).<br>
+
+    Boot Display Device: Selecciona qu&eacute; pantalla se activa al arrancar (ej. CRT para monitores antiguos).<br>
+
+    Flat Panel Type: Permite elegir la resoluci&oacute;n nativa de un panel plano conectado (desde 640x480 hasta 1280x800).<br>
+
+    Spread Spectrum Clock: Una funci&oacute;n para reducir la interferencia electromagn&eacute;tica, normalmente desactivada por defecto.</p>
+      
+   
+</br><h4>Configuracion de Puente sur</h4>
+        <img src="img/37.jpg" alt="inicio de manual" class="imagen-contenido">
+
+        <p> Configuraci&oacute;n de USB: Permite habilitar o deshabilitar los puertos USB y el controlador USB 2.0.<br>
+
+Controladores de Audio y Bus: Opciones para activar el controlador de audio de alta definici&oacute;n (HDA) y el controlador SMBUS.<br>
+
+Configuraci&oacute;n de Puertos PCIE: Muestra los ajustes para 6 puertos PCIe (del 0 al 5), permitiendo ponerlos en modo "Auto" o configurar el "IOXAPIC".<br>
+
+Otras funciones: Incluye ajustes para el puerto PCIe de alta prioridad y la opci&oacute;n de habilitar la ROM de opci&oacute;n PCI integrada.<br>
+</p>
+   
+</br><h4>Diferentes formas de salir, <br> generalmente lo que hacemos es "Save Changes and Exit" => Guardar y salir </h4>
+        <img src="img/38.jpg" alt="inicio de manual" class="imagen-contenido">
+
+        <p>Tenemos diferentes formas de salir de la configuracion de la PC </p>
+   
+</br>
+
+
+
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mi Proyecto. Todos los derechos reservados.</p>
+        <p><a href="#">Contacto</a> | <a href="#">Aviso Legal</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

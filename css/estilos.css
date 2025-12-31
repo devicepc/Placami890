@@ -1,0 +1,217 @@
+/* 1. Reset Básico y Variables */
+:root {
+    --color-principal: #007BFF;
+    --color-secundario: #0056b3;
+    --color-fondo: #F4F7F9;
+    --color-texto: #333333;
+    --color-borde: #E0E0E0;
+    --sombra-tarjeta: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --altura-menu-fijo: 50px; /* Altura del botón de menú */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    /* El contenido empieza debajo del botón fijo */
+    padding-top: var(--altura-menu-fijo); 
+}
+
+/* --- CONTENEDOR FIJO DEL MENÚ (MÓVIL) --- */
+.menu-fixed-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 2000; /* Asegura que esté por encima de todo */
+    box-shadow: var(--sombra-tarjeta);
+}
+
+
+/* --- ESTILOS DEL BOTÓN DE MENÚ (MÓVIL) --- */
+.menu-toggle {
+    display: block; 
+    background-color: var(--color-principal);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    width: 100%; /* Ocupa todo el ancho */
+    height: var(--altura-menu-fijo); /* Define la altura */
+    text-align: left;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+/* 2. Barra de Navegación (NAV) - MODO MÓVIL (Inicialmente Oculto) */
+nav {
+    background-color: #343a40;
+    color: white;
+    /* La navegación se despliega debajo del botón fijo */
+    position: absolute; /* Ocupa el espacio dentro del fixed-wrapper */
+    top: var(--altura-menu-fijo); 
+    left: 0;
+    width: 100%;
+    z-index: 1000; 
+    
+    /* --- REGLAS CLAVE PARA OCULTAR/MOSTRAR --- */
+    max-height: 0; 
+    overflow: hidden; 
+    transition: max-height 0.3s ease-in-out; 
+}
+
+/* La clase que el JavaScript agrega al NAV para mostrarlo */
+nav.nav-abierto {
+    max-height: 500px; /* Suficiente para mostrar todo el menú */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column; 
+    align-items: stretch;
+    justify-content: center;
+    gap: 0;
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: background-color 0.3s ease;
+    font-size: 0.9em;
+    text-align: center;
+}
+
+nav a:hover, nav a:focus {
+    background-color: var(--color-principal);
+    color: white;
+}
+
+/* 3. Contenido Principal (MAIN) */
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: var(--sombra-tarjeta);
+}
+/* ... Mantener el resto de estilos de h1, h2, p, .imagen-contenido ... */
+h1 {
+    font-size: 2.2em;
+    color: var(--color-principal);
+    margin-bottom: 0.5em;
+    border-bottom: 2px solid var(--color-borde);
+    padding-bottom: 10px;
+text-align: center;
+}
+
+h2 {
+    font-size: 1.8em;
+    color: var(--color-texto);
+    margin-top: 1.5em;
+    margin-bottom: 0.8em;
+    padding-left: 10px;
+    border-left: 5px solid var(--color-principal);
+text-align: center;
+}
+
+h3, h4 {
+    color: var(--color-secundario);
+    margin-top: 1.2em;
+    margin-bottom: 0.6em;
+text-align: center;
+}
+
+p {
+    margin-bottom: 1em;
+    text-align: justify;
+text-align: center;
+}
+
+.imagen-contenido {
+    max-width: 100%; 
+    height: auto;
+    display: block; 
+    margin: 20px auto; 
+    border: 1px solid var(--color-borde);
+    border-radius: 4px;
+    box-shadow: var(--sombra-tarjeta);
+}
+
+footer {
+    background-color: #343a40;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    font-size: 0.9em;
+    margin-top: 40px;
+}
+
+footer a {
+    color: var(--color-principal);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* 7. Media Queries - A partir de 768px (Desktop/Tablet grande) */
+@media (min-width: 768px) {
+    
+    body {
+        padding-top: 60px; /* Reducimos el padding en desktop, ya que el nav toma menos altura */
+    }
+    
+    /* El contenedor fijo se comporta como una barra de navegación normal */
+    .menu-fixed-wrapper {
+        position: fixed;
+        height: 60px; /* Altura de la barra completa */
+    }
+    
+    /* En escritorio, el botón del menú de hamburguesa se oculta */
+    .menu-toggle {
+        display: none;
+    }
+    
+    /* El NAV se hace visible y se sube para pegar al top del wrapper */
+    nav {
+        max-height: none; /* Ignora las reglas de ocultar/mostrar */
+        position: static; /* Vuelve a posición normal para ocupar el espacio del wrapper */
+        top: 0;
+        height: 100%;
+        display: flex; /* Asegura la alineación vertical */
+        align-items: center;
+    }
+    
+    nav ul {
+        flex-direction: row; 
+        justify-content: flex-start;
+        padding: 0 20px;
+        flex-wrap: nowrap; 
+    }
+
+    nav a {
+        border-bottom: none;
+        padding: 10px 15px;
+        text-align: left;
+    }
+
+    main {
+        padding: 40px;
+    }
+}
